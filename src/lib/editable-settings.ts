@@ -1,9 +1,29 @@
+import staffIntroImage from "../assets/staff-team-corinthian.jpg";
 import faqImage from "../assets/your-crew-recruitment.jpg";
 import { useContentValue } from "./site-content";
 
 export type EditorSetting = { id:string; label:string; value:string; type?:"textarea"|"image"|"select"; options?:{label:string;value:string}[] };
 const visibility = [{label:"Show section",value:"true"},{label:"Hide section",value:"false"}];
 export const editableSettings: Record<string,EditorSetting[]> = {
+  staff: [
+    {id:"staff.intro.image",label:"Introduction photograph",value:staffIntroImage,type:"image"},
+    {"id": "staff.intro.title", "label": "Introduction heading", "value": "You're in good hands with Your Crew."},
+    {"id": "staff.intro.body", "label": "Introduction text", "value": "We make finding great staff the easy part of running your business. Whether you need someone tomorrow or a team for your next big project, we’ll find the right people, respond quickly and take the hassle out of getting the job done. We’re approachable, easy to deal with and genuinely care about getting it right for you. Expect straight answers, quick action and exceptional service from a team that knows how to solve problems and make things happen.", "type": "textarea"},
+    {"id": "staff.intro.promise", "label": "Introduction closing statement", "value": "You look after business, we’ll look after the people."},
+    {"id": "staff.intro.button", "label": "Introduction button", "value": "Get in Touch"},
+    {"id": "staff.sector.construction", "label": "Sector: Construction", "value": "Construction"},
+    {"id": "staff.sector.warehousing", "label": "Sector: Warehousing", "value": "Warehousing"},
+    {"id": "staff.sector.manufacturing", "label": "Sector: Manufacturing", "value": "Manufacturing"},
+    {"id": "staff.sector.maintenance", "label": "Sector: Maintenance", "value": "Maintenance"},
+    {"id": "staff.workforce.0.label", "label": "Workforce tile 1", "value": "Construction"},
+    {"id": "staff.workforce.1.label", "label": "Workforce tile 2", "value": "Manufacturing"},
+    {"id": "staff.workforce.2.label", "label": "Workforce tile 3", "value": "Maintenance"},
+    {"id": "staff.workforce.3.label", "label": "Workforce tile 4", "value": "Administration"},
+    {"id": "staff.workforce.4.label", "label": "Workforce tile 5", "value": "Warehousing"},
+    {"id": "staff.workforce.5.label", "label": "Workforce tile 6", "value": "Labourers"},
+    {"id": "staff.workforce.6.label", "label": "Workforce tile 7", "value": "Trades"},
+    {"id": "staff.workforce.7.label", "label": "Workforce tile 8", "value": "Cleaners"},
+  ],
   home: [
     {id:"home.features.0.title",label:"Hero feature 1 title",value:"Skilled Workers"},
     {id:"home.features.0.body",label:"Hero feature 1 description",value:"Pre-screened tradespeople ready for site."},

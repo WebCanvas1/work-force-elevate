@@ -1,4 +1,4 @@
-import { useRequestDestination } from "../lib/editable-settings";
+import { useRequestDestination, useSetting } from "../lib/editable-settings";
 import { EmployerFaqContent } from "../components/site/EmployerFaqContent";
 import { ContentText, useContentValue } from "../lib/site-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
@@ -10,7 +10,7 @@ import {
   Wrench,
   Warehouse,
   Truck,
-  Building2,
+  Sparkles,
   Briefcase,
   Users,
   ClipboardList,
@@ -19,7 +19,7 @@ import {
   Plus,
   Minus,
 } from "lucide-react";
-import findStaff from "../assets/find-staff.jpg";
+import findStaff from "../assets/staff-banner-corinthian.jpg";
 import { Field } from "./index";
 
 export const Route = createFileRoute("/find-staff")({
@@ -43,19 +43,21 @@ const workforce = [
   { icon: Warehouse, label: "Warehousing" },
   { icon: Users, label: "Labourers" },
   { icon: Briefcase, label: "Trades" },
-  { icon: Building2, label: "Professionals" },
+  { icon: Sparkles, label: "Cleaners" },
 ];
 
-const industries = ["Construction", "Civil", "Warehousing", "Manufacturing", "Maintenance", "Commercial", "Property", "Infrastructure"];
+const industries = ["Construction", "Warehousing", "Manufacturing", "Maintenance"];
 
 function FindStaff() {
   const requestTo=useRequestDestination();
+  const introImage=useSetting("staff.intro.image");
+  const introBody=useSetting("staff.intro.body");
   return (
     <div>
       <section className="relative isolate overflow-hidden bg-primary pt-32 pb-24 text-white md:pt-40 md:pb-32">
         <div className="absolute inset-0 -z-10">
-          <img src={useContentValue("staff.hero.image", findStaff)} alt="Hiring skilled workers" className="h-full w-full object-cover opacity-35" />
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/70 to-primary" />
+          <img src={useContentValue("staff.hero.image", findStaff)} alt="Hiring skilled workers" className="h-full w-full object-cover object-[50%_10%] opacity-65" />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-primary/30" />
         </div>
         <div className="container-x max-w-4xl">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">For Employers</p>
@@ -73,6 +75,18 @@ function FindStaff() {
             <a href="tel:+61451267768" className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white">
               Call 0451 267 768
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="You are in good hands with Your Crew" className="bg-white py-16">
+        <div className="container-x grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+          <img src={introImage} alt="Your Crew team discussing staffing needs with a manufacturing worker" width={1600} height={1068} loading="lazy" className="aspect-[4/3] w-full rounded-3xl object-cover" />
+          <div>
+            <h2 className="text-3xl font-bold tracking-tight text-primary md:text-4xl"><ContentText id="staff.intro.title" fallback="You're in good hands with Your Crew." /></h2>
+            <p className="mt-5 leading-relaxed text-muted-foreground">{introBody}</p>
+            <p className="mt-5 font-bold text-primary"><ContentText id="staff.intro.promise" fallback="You look after business, we’ll look after the people." /></p>
+            <Link to="/contact" className="mt-6 inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 font-semibold text-white hover:bg-primary/90"><ContentText id="staff.intro.button" fallback="Get in Touch" /><ArrowRight className="h-5 w-5" /></Link>
           </div>
         </div>
       </section>
@@ -110,7 +124,7 @@ function FindStaff() {
           <div className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {industries.map((i) => (
               <div key={i} className="rounded-2xl border border-border bg-white px-5 py-6 text-center text-sm font-semibold text-primary transition-colors hover:border-accent">
-                {i}
+                <ContentText id={`staff.sector.${i.toLowerCase()}`} fallback={i} />
               </div>
             ))}
           </div>
@@ -136,14 +150,12 @@ function FindStaff() {
                 <span className="grid h-12 w-12 place-items-center rounded-xl bg-primary text-white transition-colors group-hover:bg-accent">
                   <w.icon className="h-5 w-5" />
                 </span>
-                <p className="font-semibold text-primary">{w.label}</p>
+                <p className="font-semibold text-primary"><ContentText id={`staff.workforce.${i}.label`} fallback={w.label} /></p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
-
-      <EmployerFaqContent />
 
       <section id="request" className="bg-white py-24 md:py-32">
         <div className="container-x mx-auto max-w-3xl">
@@ -155,6 +167,7 @@ function FindStaff() {
           <RequestForm />
         </div>
       </section>
+      <EmployerFaqContent showHeading />
     </div>
   );
 }
@@ -173,7 +186,7 @@ function RequestForm() {
         <Field label="Email" name="email" type="email" required />
         <Field label="Phone" name="phone" type="tel" />
         <Field label="Industry" name="industry" as="select">
-          {["Construction", "Manufacturing", "Maintenance", "Warehousing", "Other"].map((o) => <option key={o}>{o}</option>)}
+          {industries.map((o) => <option key={o}>{o}</option>)}
         </Field>
         <Field label="Workers needed" name="count" type="number" />
         <Field label="Site location" name="location" />

@@ -1,10 +1,11 @@
 import { ContentText } from "../../lib/site-content";
 import { faqGroups } from "../../lib/faq-data";
 
-export function EmployerFaqContent() {
+export function EmployerFaqContent({showHeading=false}:{showHeading?:boolean}) {
   return (
     <section className="bg-surface py-16 md:py-24" aria-label="Frequently asked questions">
       <div className="container-x max-w-5xl">
+        {showHeading && <h2 className="mb-8 text-center text-3xl font-bold text-primary md:text-4xl"><ContentText id="staff.faq.title" fallback="Frequently asked questions" /></h2>}
         <nav aria-label="FAQ categories" className="mb-12 flex flex-wrap justify-center gap-3">
           {faqGroups.map(group => (
             <a key={group.id} href={`#faq-${group.id}`}

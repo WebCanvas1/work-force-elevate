@@ -12,7 +12,7 @@ import { setContent, type ContentMap } from "../../lib/site-content";
 import { parseSections, sectionKey, type SiteSection, type SectionKind } from "./DynamicSections";
 import homeImage from "../../assets/hero-construction.jpg";
 import aboutImage from "../../assets/about-team.jpg";
-import staffImage from "../../assets/find-staff.jpg";
+import staffImage from "../../assets/staff-banner-corinthian.jpg";
 import jobsImage from "../../assets/your-crew-recruitment.jpg";
 import { jobPageCopy, jobBenefits } from "../../lib/job-page-content";
 import logoImage from "../../assets/your-crew-logo.png";
