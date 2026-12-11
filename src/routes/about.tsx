@@ -2,7 +2,7 @@ import { useSetting, editableDefaults } from "../lib/editable-settings";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { ArrowRight, UserRound, MessageCircle, Award, Handshake, Compass, ShieldCheck, HeartHandshake, Sparkles } from "lucide-react";
-import aboutTeam from "../assets/about-team.jpg";
+import aboutTeam from "../assets/crew-team-138.jpg";
 import { ContentText, useContentValue } from "../lib/site-content";
 
 export const Route = createFileRoute("/about")({

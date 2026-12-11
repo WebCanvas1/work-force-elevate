@@ -1,9 +1,9 @@
-import planning from "../assets/hero-construction.jpg";
-import welcome from "../assets/about-team.jpg";
-import manufacturing from "../assets/service-manufacturing.jpg";
-import candidate from "../assets/service-construction.jpg";
-import maintenance from "../assets/service-maintenance.jpg";
-import communication from "../assets/your-crew-recruitment.jpg";
+import planning from "../assets/crew-brief-150.jpg";
+import welcome from "../assets/staff-banner-corinthian.jpg";
+import manufacturing from "../assets/crew-warehouse-103.jpg";
+import candidate from "../assets/crew-consultation-092.jpg";
+import maintenance from "../assets/crew-site-040.jpg";
+import communication from "../assets/crew-meeting-067.jpg";
 
 import type { NewsArticle } from "./news";
 
@@ -71,11 +71,11 @@ const samples = [
 ];
 
 const sampleImages = [
-  {image:planning,alt:"Construction team planning work on site"},
+  {image:planning,alt:"Reviewing a Your Crew staffing brief"},
   {image:welcome,alt:"Workers in safety equipment ready to join a site team"},
-  {image:manufacturing,alt:"Manufacturing workers in a production facility"},
-  {image:candidate,alt:"Worker in PPE reviewing construction plans"},
-  {image:maintenance,alt:"Property maintenance work in progress"},
+  {image:manufacturing,alt:"Forklift operator at the Corinthian Doors warehouse"},
+  {image:candidate,alt:"Your Crew consultant discussing an opportunity"},
+  {image:maintenance,alt:"Your Crew representative visiting a building site"},
   {image:communication,alt:"Your Crew team discussing workforce needs"},
 ];
 

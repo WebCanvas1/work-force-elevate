@@ -1,6 +1,6 @@
 import { useSetting, safeMapUrl, safeWebUrl, editableDefaults } from "../lib/editable-settings";
 import { contactServices } from "../lib/contact-services";
-import officeImg from "../assets/your-crew-recruitment.jpg";
+import officeImg from "../assets/crew-meeting-067.jpg";
 import { ContentVisibility } from "../components/site/ContentVisibility";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
@@ -28,12 +28,12 @@ import {
 } from "lucide-react";
 
 import certificationsImg from "../assets/certifications.png";
-import heroImg from "../assets/hero-construction.jpg";
+import heroImg from "../assets/crew-site-040.jpg";
 import { homeProcessSteps } from "../lib/home-process";
 import { ContentImage, ContentText, useContentValue } from "../lib/site-content";
-import constructionImg from "../assets/service-construction.jpg";
-import manufacturingImg from "../assets/service-manufacturing.jpg";
-import maintenanceImg from "../assets/service-maintenance.jpg";
+import constructionImg from "../assets/crew-site-040.jpg";
+import manufacturingImg from "../assets/crew-warehouse-103.jpg";
+import maintenanceImg from "../assets/staff-banner-corinthian.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -223,8 +223,8 @@ function Hero() {
 
           <img
             src={useContentValue("home.hero.image",heroImg)}
-            alt="Skilled construction workers"
-            className="absolute inset-0 h-full w-full rounded-[3rem] object-cover object-center shadow-2xl"
+            alt="Your Crew representative meeting a worker at a building site"
+            className="absolute inset-0 h-full w-full rounded-[3rem] object-cover object-[35%_center] shadow-2xl"
             width={900}
             height={1100}
           />

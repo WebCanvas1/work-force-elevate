@@ -31,7 +31,7 @@ function FaqPage() {
             <h1 className="mt-5 text-5xl font-extrabold tracking-tight md:text-6xl">{title}</h1>
             <p className="mt-6 max-w-xl text-xl leading-relaxed text-white/80">{introduction}</p>
           </div>
-          <img src={image} alt="Your Crew team discussing workforce questions" width={1200} height={800} fetchPriority="high" className="aspect-[3/2] w-full rounded-3xl object-cover shadow-lg" />
+          <img src={image} alt="Your Crew team discussing workforce questions" width={1200} height={800} fetchPriority="high" className="aspect-[3/2] w-full rounded-3xl object-cover object-[center_70%] shadow-lg" />
         </div>
       </section>
       <EmployerFaqContent />

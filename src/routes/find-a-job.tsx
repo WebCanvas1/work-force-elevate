@@ -7,7 +7,7 @@ import { FaqSection, jobFaqs } from "../components/site/FaqSection";
 import { WorkforceOneEmbed } from "../components/site/WorkforceOneEmbed";
 import { ContentText, useContentValue } from "../lib/site-content";
 import { jobPageCopy, jobBenefits } from "../lib/job-page-content";
-import recruitmentPhoto from "../assets/your-crew-recruitment.jpg";
+import recruitmentPhoto from "../assets/crew-meeting-067.jpg";
 
 export const Route = createFileRoute("/find-a-job")({
   head: () => ({

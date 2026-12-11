@@ -1,5 +1,5 @@
 import staffIntroImage from "../assets/staff-team-corinthian.jpg";
-import faqImage from "../assets/your-crew-recruitment.jpg";
+import faqImage from "../assets/crew-consultation-092.jpg";
 import { useContentValue } from "./site-content";
 
 export type EditorSetting = { id:string; label:string; value:string; type?:"textarea"|"image"|"select"; options?:{label:string;value:string}[] };
