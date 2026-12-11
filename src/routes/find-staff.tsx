@@ -56,8 +56,8 @@ function FindStaff() {
     <div>
       <section className="relative isolate overflow-hidden bg-primary pt-32 pb-24 text-white md:pt-40 md:pb-32">
         <div className="absolute inset-0 -z-10">
-          <img src={useContentValue("staff.hero.image", findStaff)} alt="Hiring skilled workers" className="h-full w-full object-cover object-[50%_10%] opacity-65" />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-primary/30" />
+          <img src={useContentValue("staff.hero.image", findStaff)} alt="Hiring skilled workers" className="h-full w-full object-cover object-[50%_10%] opacity-100" />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/75 via-primary/55 to-primary/15" />
         </div>
         <div className="container-x max-w-4xl">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">For Employers</p>
