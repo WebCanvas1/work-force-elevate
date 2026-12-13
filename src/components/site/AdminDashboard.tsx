@@ -10,7 +10,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Save, Eye, Image as ImageIcon, LayoutDashboard, Settings, FileText, LogOut, RotateCcw, Search, CheckCircle2, AlertCircle, ExternalLink } from "lucide-react";
 import { setContent, type ContentMap } from "../../lib/site-content";
 import { parseSections, sectionKey, type SiteSection, type SectionKind } from "./DynamicSections";
-import homeImage from "../../assets/crew-site-040.jpg";
+import homeImage from "../../assets/home-hero-meeting-067.jpg";
 import aboutImage from "../../assets/crew-team-138.jpg";
 import staffImage from "../../assets/staff-banner-corinthian.jpg";
 import jobsImage from "../../assets/crew-meeting-067.jpg";

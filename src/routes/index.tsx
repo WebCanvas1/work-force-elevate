@@ -28,7 +28,7 @@ import {
 } from "lucide-react";
 
 import certificationsImg from "../assets/certifications.png";
-import heroImg from "../assets/crew-site-040.jpg";
+import heroImg from "../assets/home-hero-meeting-067.jpg";
 import { homeProcessSteps } from "../lib/home-process";
 import { ContentImage, ContentText, useContentValue } from "../lib/site-content";
 import constructionImg from "../assets/crew-site-040.jpg";
@@ -223,8 +223,8 @@ function Hero() {
 
           <img
             src={useContentValue("home.hero.image",heroImg)}
-            alt="Your Crew representative meeting a worker at a building site"
-            className="absolute inset-0 h-full w-full rounded-[3rem] object-cover object-[35%_center] shadow-2xl"
+            alt="Your Crew team meeting with a client to discuss staffing needs"
+            className="absolute inset-0 h-full w-full rounded-[3rem] object-cover object-[50%_center] shadow-2xl"
             width={900}
             height={1100}
           />
